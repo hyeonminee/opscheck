@@ -8,6 +8,16 @@
 
 ![OpsCheck 첫 화면](doc/verification/ui-overview.png)
 
+## 시연 영상
+
+[![OpsCheck 시연 영상 — 클릭하여 재생](doc/verification/opscheck-demo-poster.png)](doc/verification/opscheck-demo.mp4)
+
+**[시연 영상 보기](doc/verification/opscheck-demo.mp4)** · 1분 03초 · 무음·설명 자막
+
+단일 서비스 진단 → 처리 과정·초안 검증 → 후속 질문 재조회·이전 관측 비교 → 복수 서비스 진단 → 조사 이력·Markdown 보고서 다운로드 순서로 실제 앱을 조작한 화면입니다.
+
+> `LLM_BACKEND=fake`의 고정 모델 응답과 실제 MCP 서버의 수업 샘플 데이터를 사용했습니다. 실제 모델의 응답 품질·속도를 보여주는 영상이 아닙니다. 첫 초안 반려와 재작성은 fake 모드의 결정론적 시연 동작이며, 운영 조치는 자동 실행하지 않습니다.
+
 ## 주요 기능
 
 - 조사 대상 확인 및 계획 검증: 누락 보완, 중복·범위 밖 조사 제외
